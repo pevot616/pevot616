@@ -1,7 +1,7 @@
 <!-- PEVOT | GitHub Profile README -->
 
 <p align="center">
-  <img src="./pevot-matrix-ascii.svg" alt="PEVOT Banner" width="100%" />
+  <img src="https://raw.githubusercontent.com/pevot616/pevot616/main/pevot-matrix-ascii.svg?v=2" alt="PEVOT Banner" width="100%" />
 </p>
 
 <p align="center">
