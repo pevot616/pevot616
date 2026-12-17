@@ -1,23 +1,8 @@
 <!-- PEVOT | GitHub Profile README -->
 
 <p align="center">
-  <img src="./PEVOT-Terminal-GitHub.gif" alt="PEVOT Banner GIF" width="100%" />
+  <img src="./pevot-matrix-ascii.svg" alt="PEVOT Banner" width="100%" />
 </p>
-
-```text
-╔══════════════════════════════════════════════════════════════╗
-║                                                              ║
-║   ██████╗ ███████╗██╗   ██╗ ██████╗ ████████╗                ║
-║   ██╔══██╗██╔════╝██║   ██║██╔═══██╗╚══██╔══╝                ║
-║   ██████╔╝█████╗  ██║   ██║██║   ██║   ██║                   ║
-║   ██╔═══╝ ██╔══╝  ╚██╗ ██╔╝██║   ██║   ██║                   ║
-║   ██║     ███████╗ ╚████╔╝ ╚██████╔╝   ██║                   ║
-║   ╚═╝     ╚══════╝  ╚═══╝   ╚═════╝    ╚═╝                   ║
-║                                                              ║
-║   > Hey, I'm PEVOT                                           ║
-║                                                              ║
-╚══════════════════════════════════════════════════════════════╝
-```
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=900&color=39FF88&center=true&vCenter=true&width=650&lines=Building+Discord+bots+%26+automation.;Exploring+cybersecurity+tools.;Writing+code%2C+breaking+problems%2C+learning+daily." alt="Typing introduction" />
@@ -53,8 +38,3 @@ I'm a developer interested in building useful Discord bots, automation projects,
 [+] Exploring       Cybersecurity fundamentals
 [+] Improving       Python • JavaScript • Node.js • C++
 [*] Always           Learning something new
-```
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2800&pause=1100&color=39FF88&center=true&vCenter=true&width=500&lines=%3E+Thanks+for+visiting.;%3E+See+you+around+the+repos_" alt="Terminal sign-off" />
-</p>
